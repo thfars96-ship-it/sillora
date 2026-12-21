@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b9d6e3">
+  <meta name="description" content="SILLORA — اكتشف عطرك الخاص. عطور تعبّر عن شخصيتك وتترك أثراً لا يُنسى.">
+  <title>SILLORA | The Art of Scent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#home" class="logo" aria-label="SILLORA home">SILLORA<span>.</span></a>
+    <nav class="nav" id="mainNav" aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a>
+      <a href="#collection">العطور</a>
+      <a href="#story">قصتنا</a>
+      <a href="#delivery">التوصيل</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="openCart" type="button" aria-label="فتح سلة المشتريات">
+        <span class="bag-label">BAG</span><span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">THE ART OF PERSONALITY — 2026</span>
+        <h1>BEYOND<br>THE <i>SCENT.</i></h1>
+        <p>مش مجرد عطر... دي بصمتك اللي بتفضل بعد ما تمشي.</p>
+        <a href="#collection" class="primary-button">اكتشف المجموعة <span aria-hidden="true">↙</span></a>
+        <span class="hero-note">A SCENT THAT LEAVES A LEGACY.</span>
+      </div>
+      <div class="hero-visual" role="img" aria-label="زجاجة عطر فاخرة وسط إضاءة هادئة">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-bottle"><div class="bottle-cap"></div><div class="bottle-neck"></div><div class="bottle-glass"><span>SILLORA</span><small>EAU DE PARFUM</small></div></div>
+        <span class="visual-caption">THE SIGNATURE COLLECTION <b>01 / 08</b></span>
+      </div>
+    </section>
+
+    <section class="intro">
+      <span class="eyebrow">NOT EVERY SCENT IS FOR EVERYONE</span>
+      <h2>كن مختلفاً.<br><i>كن أنت.</i></h2>
+      <p>اكتشف عطرك الخاص، واختر الرائحة اللي بتحكي قصتك من غير كلام.</p>
+      <span class="intro-mark">S.</span>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE SILLORA SELECTION</span><h2>Our <i>Collection.</i></h2></div>
+        <span class="collection-count">01 — 08</span>
+      </div>
+      <div class="collection-toolbar">
+        <p>اختار الرائحة اللي تشبهك.</p>
+        <div class="filters" role="group" aria-label="تصفية العطور">
+          <button class="filter active" data-filter="all" type="button">الكل</button>
+          <button class="filter" data-filter="men" type="button">رجالي</button>
+          <button class="filter" data-filter="women" type="button">نسائي</button>
+          <button class="filter" data-filter="unisex" type="button">مشترك</button>
+        </div>
+      </div>
+      <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-inner">
+        <span class="eyebrow">BEYOND THE ORDINARY</span>
+        <h2>YOUR SCENT.<br><i>YOUR STORY.</i></h2>
+        <p>SILLORA is more than a fragrance. It's a feeling, a memory, and an identity.</p>
+        <a href="#collection" class="outline-button">اكتشف عطرك <span aria-hidden="true">↙</span></a>
+      </div>
+      <span class="story-side">A SCENT THAT LEAVES A LEGACY</span>
+    </section>
+
+    <section class="delivery" id="delivery">
+      <span class="eyebrow">LOCAL DELIVERY</span>
+      <h2>إسماعيلية، <i>نحن أقرب إليك.</i></h2>
+      <p>استمتع بتجربة SILLORA مع خدمة توصيل داخل الإسماعيلية.</p>
+      <div class="delivery-line"><span></span><b>DELIVERED WITH CARE</b><span></span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">SILLORA<span>.</span></a>
+    <p class="footer-tagline">A SCENT THAT LEAVES A LEGACY.</p>
+    <div class="footer-bottom"><small>© 2026 SILLORA. ALL RIGHTS RESERVED.</small><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="cart-header"><div><span class="eyebrow">YOUR SELECTION</span><h2>Your Bag <span id="cartHeadingCount">(0)</span></h2></div><button id="closeCart" class="close-button" type="button" aria-label="إغلاق">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-message">سلتك لسه فاضية.</p></div>
+    <div class="cart-bottom"><div class="total-row"><span>الإجمالي</span><strong id="cartTotal">0 EGP</strong></div><button id="checkoutButton" class="primary-button full-button" type="button">إتمام الطلب <span>↙</span></button><p class="cart-note">يتم تأكيد طلبك من خلال WhatsApp.</p></div>
+  </aside>
+
+  <section class="modal checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <button id="closeCheckout" class="close-button modal-close" type="button" aria-label="إغلاق">×</button>
+    <span class="eyebrow">SILLORA CHECKOUT</span><h2 id="checkoutTitle">أكمل <i>طلبك.</i></h2>
+    <form id="checkoutForm">
+      <label for="customerName">الاسم بالكامل</label><input type="text" id="customerName" required autocomplete="name" placeholder="اكتب اسمك">
+      <label for="customerPhone">رقم الهاتف</label><input type="tel" id="customerPhone" required pattern="[0-9+٠-٩ ]{10,16}" autocomplete="tel" placeholder="01xxxxxxxxx">
+      <label for="customerArea">المنطقة داخل الإسماعيلية</label><input type="text" id="customerArea" required placeholder="مثال: حي السلام">
+      <label for="customerAddress">العنوان بالتفصيل</label><textarea id="customerAddress" required autocomplete="street-address" placeholder="الشارع ورقم العقار وأي تفاصيل تساعدنا"></textarea>
+      <label for="paymentMethod">طريقة الدفع</label><select id="paymentMethod"><option value="الدفع عند الاستلام">الدفع عند الاستلام</option></select>
+      <div class="checkout-total">إجمالي الطلب: <strong id="checkoutTotal">0 EGP</strong></div>
+      <button type="submit" class="primary-button full-button" id="confirmOrderButton">تأكيد الطلب <span>↗</span></button>
+    </form>
+    <p class="form-note">التوصيل متاح داخل الإسماعيلية فقط. سيتم فتح WhatsApp لإرسال تفاصيل الطلب.</p>
+    <div id="orderMessage" class="order-message" role="status"></div>
+  </section>
+
+  <section class="modal details-modal" id="detailsModal" role="dialog" aria-modal="true" aria-labelledby="detailsName" aria-hidden="true">
+    <button id="closeDetails" class="close-button modal-close" type="button" aria-label="إغلاق">×</button>
+    <div class="details-layout"><div class="details-image-wrap"><img id="detailsImage" src="" alt=""></div><div class="details-copy"><span class="eyebrow">DISCOVER YOUR SCENT</span><span class="details-category" id="detailsCategory"></span><h2 id="detailsName"></h2><p class="details-description" id="detailsDescription"></p><div class="details-notes"><strong>SCENT PROFILE</strong><p id="detailsNotes"></p></div><div class="details-price" id="detailsPrice"></div><button class="primary-button full-button" id="detailsAddButton" type="button">أضف للسلة <span>＋</span></button></div></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
