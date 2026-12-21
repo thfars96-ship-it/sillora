@@ -1,8 +1,12 @@
 const products = [
-  {id:1,name:"NOIR 01",category:"men",categoryName:"رجالي",description:"عطر يعبر عن القوة والثقة والحضور.",notes:"Woody • Amber • Spicy",price:950,image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900&q=85"},
-  {id:2,name:"ROSE 02",category:"women",categoryName:"نسائي",description:"رائحة أنيقة تجمع بين النعومة والجاذبية.",notes:"Floral • Rose • Musk",price:1100,image:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=900&q=85"},
-  {id:3,name:"OUD 03",category:"unisex",categoryName:"مشترك",description:"مزيج مميز من العود والفانيليا والأخشاب.",notes:"Oud • Vanilla • Woods",price:1250,image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=900&q=85"},
-  {id:4,name:"AMBER 04",category:"unisex",categoryName:"مشترك",description:"رائحة دافئة وحلوة تترك انطباعاً مميزاً.",notes:"Amber • Musk • Sweet",price:850,image:"https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=900&q=85"}
+  {id:5,name:"IBRAQ Diamond Collection",category:"women",categoryName:"نسائي",description:"عطر نسائي أنيق يضيف لمسة مميزة لإطلالتك.",notes:"7 Bottles",price:250,image:"ibraq-diamond.jpg"},
+  {id:6,name:"IBRAQ Musk Collection",category:"women",categoryName:"نسائي",description:"عطر نسائي أنيق يضيف لمسة مميزة لإطلالتك.",notes:"5 Bottles",price:250,image:"ibraq-musk.jpg"},
+  {id:7,name:"ASSAF Miss Sakura",category:"women",categoryName:"نسائي",description:"عطر نسائي أنيق يضيف لمسة مميزة لإطلالتك.",notes:"Eau de Parfum",price:250,image:"miss-sakura.jpg"},
+  {id:8,name:"ASSAF Frankel Aventus",category:"men",categoryName:"رجالي",description:"عطر رجالي بحضور مميز.",notes:"Eau de Parfum • 30 ml",price:250,image:"frankel.jpg"},
+  {id:9,name:"ASSAF Wanted Lady",category:"women",categoryName:"نسائي",description:"عطر نسائي أنيق يضيف لمسة مميزة لإطلالتك.",notes:"Extrait de Parfum • 30 ml",price:250,image:"wanted-lady.jpg"},
+  {id:10,name:"Jean Paul Gaultier La Belle",category:"women",categoryName:"نسائي",description:"عطر نسائي أنيق يضيف لمسة مميزة لإطلالتك.",notes:"Perfume",price:250,image:"la-belle.jpg"},
+  {id:11,name:"ASSAF Lip Stick",category:"women",categoryName:"نسائي",description:"عطر نسائي أنيق يضيف لمسة مميزة لإطلالتك.",notes:"Arrogate Collection",price:250,image:"lip-stick.jpg"},
+  {id:12,name:"ASSAF Wild Colt",category:"unisex",categoryName:"مشترك",description:"عطر مميز يناسب الرجال والنساء.",notes:"30 ml",price:250,image:"wild-colt.jpg"}
 ];
 
 const WHATSAPP_NUMBER = "201275001721";
